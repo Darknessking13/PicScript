@@ -1,6 +1,8 @@
+use chrono::Utc;
 use clap::Parser;
 use picscript::{Interpreter, Lexer, Parser, Renderer};
 use serde::{Deserialize, Serialize};
+use serde_json;
 use std::collections::HashMap;
 use std::fs;
 use std::path::Path;
@@ -65,6 +67,7 @@ struct BenchmarkRun {
     results: Vec<BenchmarkResult>,
 }
 
+#[derive(Clone)]
 struct Benchmark {
     name: String,
     category: String,
