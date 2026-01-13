@@ -36,6 +36,7 @@ plotters = "0.3"
 sysinfo = "0.29"
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
+chrono = "0.4"
 
 [[bin]]
 name = "picscript"
@@ -44,6 +45,10 @@ path = "src/main.rs"
 [[bin]]
 name = "picscript_bench"
 path = "benchmarks/bench_main.rs"
+
+[[bin]]
+name = "picscript_charts"
+path = "benchmarks/charts/generate.rs"
 
 [[bench]]
 name = "picscript_criterion"
