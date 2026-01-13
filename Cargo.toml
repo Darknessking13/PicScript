@@ -1,0 +1,54 @@
+[package]
+name = "picscript"
+version = "1.0.0"
+edition = "2021"
+description = "A declarative language for programmatic image creation"
+authors = ["PicScript Team"]
+
+[dependencies]
+# CLI
+clap = { version = "4.4", features = ["derive"] }
+
+# Image processing
+image = "0.24"
+imageproc = "0.23"
+
+# Text rendering
+rusttype = "0.9"
+
+# SVG generation
+svg = "0.14"
+
+# Random number generation
+rand = "0.8"
+
+# Error handling
+thiserror = "1.0"
+
+# Color parsing
+csscolorparser = "0.6"
+
+# Benchmarking (dev-dependencies only)
+[dev-dependencies]
+criterion = "0.5"
+pprof = { version = "0.12", features = ["criterion", "flamegraph"] }
+plotters = "0.3"
+sysinfo = "0.29"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+[[bin]]
+name = "picscript"
+path = "src/main.rs"
+
+[[bin]]
+name = "picscript_bench"
+path = "benchmarks/bench_main.rs"
+
+[[bench]]
+name = "picscript_criterion"
+harness = false
+
+[lib]
+name = "picscript"
+path = "src/lib.rs"

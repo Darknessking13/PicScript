@@ -1,0 +1,60 @@
+image width=600 height=600 background=#f0f8ff
+
+# Draw a cute cat!
+let center_x = 300
+let center_y = 250
+
+# Cat body
+layer "body":
+    circle x=center_x y=center_y+130 radius=80 fill=#ff8c42 stroke=#d96b2a
+
+# Cat head
+layer "head":
+    circle x=center_x y=center_y radius=70 fill=#ff8c42 stroke=#d96b2a
+
+# Ears
+layer "ears":
+    # Left ear
+    polygon points=[(250,150), (230,100), (270,140)] fill=#ff8c42 stroke=#d96b2a
+    polygon points=[(250,150), (240,120), (265,140)] fill=#ffb380
+    
+    # Right ear
+    polygon points=[(350,150), (370,100), (330,140)] fill=#ff8c42 stroke=#d96b2a
+    polygon points=[(350,150), (360,120), (335,140)] fill=#ffb380
+
+# Eyes
+layer "eyes":
+    # Left eye outer
+    circle x=275 y=245 radius=12 fill=#2d5016
+    # Left eye iris
+    circle x=277 y=240 radius=6 fill=#90ee90
+    # Left eye highlight
+    circle x=279 y=237 radius=3 fill=white
+    
+    # Right eye outer
+    circle x=325 y=245 radius=12 fill=#2d5016
+    # Right eye iris
+    circle x=327 y=240 radius=6 fill=#90ee90
+    # Right eye highlight
+    circle x=329 y=237 radius=3 fill=white
+
+# Nose
+layer "nose":
+    polygon points=[(300,265), (295,275), (305,275)] fill=#d96b2a
+
+# Mouth
+layer "mouth":
+    line x1=300 y1=275 x2=290 y2=285 stroke=#d96b2a
+    line x1=300 y1=275 x2=310 y2=285 stroke=#d96b2a
+
+# Whiskers
+layer "whiskers":
+    line x1=230 y1=260 x2=180 y2=255 stroke=#333333
+    line x1=230 y1=270 x2=180 y2=275 stroke=#333333
+    line x1=370 y1=260 x2=420 y2=255 stroke=#333333
+    line x1=370 y1=270 x2=420 y2=275 stroke=#333333
+
+# Paws
+layer "paws":
+    circle x=250 y=400 radius=25 fill=#ff8c42 stroke=#d96b2a
+    circle x=350 y=400 radius=25 fill=#ff8c42 stroke=#d96b2a
